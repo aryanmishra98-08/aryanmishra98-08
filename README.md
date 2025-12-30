@@ -17,9 +17,7 @@ I'm a passionate GenAI engineer with 4+ years of experience building production-
 ## 💼 Current Focus
 
 🔧 Exploring autonomous AI agent architectures and workflow optimization
-
-🤖 Building production-grade GenAI applications with focus on reliability and scalability
-
+🤖 Building production-grade GenAI applications with a focus on reliability and scalability
 📝 Sharing knowledge through technical writing and open-source contributions
 
 ## 🛠️ Tech Stack
@@ -36,12 +34,6 @@ I'm a passionate GenAI engineer with 4+ years of experience building production-
 **Frameworks & Tools**  
 `Apache Airflow` `Microsoft Bot Framework` `ServiceNow` `Copilot Studio` `Genesys` `Twilio` `UltraVox`
 
-## 📈 GitHub Stats
-
-![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
-
 ## 💡 What I'm Exploring
 
 Currently diving deep into:
@@ -50,12 +42,6 @@ Currently diving deep into:
 - 🎯 AI-powered autonomous systems and workflows
 - 🧠 RAG architectures for enterprise applications
 - 🛠️ Building reliable GenAI products
-
-## 📝 Technical Writing
-
-I share insights and tutorials on AI engineering:
-
-📚 [Medium Blog](https://medium.com/@aryanmishra98.08) - GenAI, LLMs, and AI architecture
 
 ## 🌐 Connect With Me
 
@@ -82,5 +68,3 @@ I'm interested in:
 ---
 
 💬 **Open to interesting conversations about AI, automation, and building intelligent systems!**
-
-⭐️ From [mishra-aryan](https://github.com/YOUR_GITHUB_USERNAME)
