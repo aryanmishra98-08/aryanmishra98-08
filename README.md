@@ -1,62 +1,56 @@
-# Hi there, I'm Aryan Mishra 👋
+## Hi there, Aryan Mishra 👋
 
-**GenAI Engineer & Python Developer** | Building intelligent AI systems and automation solutions
+**Building Gen AI Solutions @ Hexaware | Sharing insights on Generative AI, Cloud & Enterprise Automation**
 
-## 🚀 About Me
+### 🚀 About Me
 
 I'm a passionate GenAI engineer with 4+ years of experience building production-ready AI applications. I specialize in multi-agent systems, conversational AI, and intelligent automation platforms.
 
 **What I Do:**
-- 🤖 Design and implement **multi-agent AI systems** and AI orchestration workflows
-- 🔄 Build intelligent automation platforms with **Apache Airflow** and AI-powered recovery
-- 💬 Develop **conversational AI** solutions and LLM-powered applications
-- 📊 Create **RAG pipelines** and advanced prompt engineering solutions
+- 🤖 Design and build production-grade AI systems including **Multi-agent Architectures**, **Intelligent Automation** with **AI-powered Recovery**, **Conversational AI Solutions**, and **RAG Pipelines** with **Advanced Prompt Engineering**
 - ☁️ Deploy cloud-native AI architectures on **Azure** and **AWS**
-- ✍️ Write about AI engineering and best practices on **Medium**
+- ✍️ Write about AI engineering and best practices on **Medium** and **LinkedIn**
 
-## 💼 Current Focus
+### 💼 Current Focus
 
-🔧 Exploring autonomous AI agent architectures and workflow optimization
-🤖 Building production-grade GenAI applications with a focus on reliability and scalability
-📝 Sharing knowledge through technical writing and open-source contributions
+- 🔧 Exploring autonomous AI agent architectures and workflow optimization
+- 🤖 Building production-grade GenAI applications with a focus on reliability and scalability
+- 📝 Sharing knowledge through technical writing and open-source contributions
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 **GenAI & LLMs**  
-`OpenAI` `AWS Bedrock` `Azure AI Foundry` `Claude` `Cohere` `Mistral` `LLaMA` `RAG` `Prompt Engineering`
+`Multi-Agent` `Conversational AI ` `RAG` `Prompt Engineering` `AWS Bedrock` `Azure AI Foundry` `OpenAI` `Claude` `Cohere` `Mistral` `LLaMA` 
 
 **Languages & Databases**  
-`Python` `SQL` `PostgreSQL` `MySQL` `PowerShell` `Bash`
+`Python` `SQL` `PowerShell` `Bash`
 
 **Cloud Platforms**  
-`Azure AI` `AWS` `Lambda` `S3` `DynamoDB` `EC2` `Azure Functions` `Azure VMs`
+`Azure` `AWS`
 
 **Frameworks & Tools**  
-`Apache Airflow` `Microsoft Bot Framework` `ServiceNow` `Copilot Studio` `Genesys` `Twilio` `UltraVox`
+`Apache Airflow` `Microsoft Bot Framework` `ServiceNow` `Copilot Studio` `Genesys` `Twilio` `Ultravox`
 
-## 💡 What I'm Exploring
+### 💡 What I'm Exploring
 
 Currently diving deep into:
 - 🔬 Advanced multi-agent orchestration patterns
 - ⚡ Production LLM optimization and fine-tuning
-- 🎯 AI-powered autonomous systems and workflows
-- 🧠 RAG architectures for enterprise applications
-- 🛠️ Building reliable GenAI products
 
-## 🌐 Connect With Me
+### 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mishra-aryan/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aryanmishra98.08)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanmishra98.08@gmail.com)
 
-## 🎯 Interests & Hobbies
+### 🎯 Interests & Hobbies
 
 Beyond code:
 - 📚 **Book Reading** - Always learning something new
 - 🏃 **Long-distance Running** - Marathon enthusiast
 - 📸 **Photography** - Capturing moments and perspectives
 
-## 📫 Let's Collaborate
+### 📫 Let's Collaborate
 
 I'm interested in:
 - 🤝 Open-source GenAI projects
